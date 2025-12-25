@@ -6,7 +6,7 @@
 
 <div class="socials-container">
 	<!-- Twitter (PUTIH) -->
-	<Social tip="Twitter" link="https://x.com/Krampus_?s=11&t=p8y9jAhkYdmzWlb-DnEN9Q">
+	<Social tip="Twitter" link="#">
 		<svg
 			width="22"
 			height="22"
@@ -22,7 +22,7 @@
 	</Social>
 
 	<!-- DexScreener (PUTIH) -->
-	<Social tip="Pumpfun" link="https://pump.fun/coin/FBnZpnn7VPsgNnZfqEBN7EcVwQEwsBMr5HJDBmQYpump">
+	<Social tip="Pumpfun" link="#">
 		<img src="/dexscreener.svg" alt="Pumpfun" class="icon icon-img" />
 	</Social>
 </div>
