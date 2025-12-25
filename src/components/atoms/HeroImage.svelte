@@ -3,7 +3,7 @@
 	let xRotation = 0;
 	let yRotation = 0;
 
-	const src = '/krampus.webp';
+	const src = '/art7.png';
 
 	function enterRotate3D(e: MouseEvent) {
 		zoom = true;

@@ -7,7 +7,7 @@
 
 	let activity = `${user.username}`,
 		details = 'online',
-		activityImage = 'krampus.webp',
+		activityImage = 'art7.png',
 		pulse = 30000,
 		activityNumber = 0,
 		state: string,
@@ -130,7 +130,7 @@
 						activity = `@${user.username}`;
 						details = data.discord_status.charAt(0).toUpperCase() + data.discord_status.slice(1);
 						details = details === 'Dnd' ? 'Do Not Disturb' : details;
-						activityImage = 'krampus.webp';
+						activityImage = 'art7.png';
 						smallImage = '';
 						cancelAnimationFrame(currentRequestAnimationFrame);
 						tick();

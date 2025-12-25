@@ -18,5 +18,25 @@
         "name": "kramus/art4",
         "tall": true,
         "extension": "png"
+    },
+    {
+        "name": "kramus/art5",
+        "tall": true,
+        "extension": "png"
+    },
+    {
+        "name": "kramus/art6",
+        "tall": true,
+        "extension": "png"
+    },
+    {
+        "name": "kramus/art7",
+        "tall": true,
+        "extension": "png"
+    },
+    {
+        "name": "kramus/art8",
+        "tall": true,
+        "extension": "png"
     }
 ]
