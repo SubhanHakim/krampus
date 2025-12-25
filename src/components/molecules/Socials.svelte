@@ -6,7 +6,7 @@
 
 <div class="socials-container">
 	<!-- Twitter (PUTIH) -->
-	<Social tip="Twitter" link="#">
+	<Social tip="Twitter" link="https://x.com/krampusdevil_?s=21&t=RhEbVKiipjrmWTbsvZD5ZA">
 		<svg
 			width="22"
 			height="22"
