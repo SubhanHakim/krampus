@@ -22,7 +22,7 @@
 	</Social>
 
 	<!-- DexScreener (PUTIH) -->
-	<Social tip="Pumpfun" link="#">
+	<Social tip="Pumpfun" link="https://pump.fun/coin/3tr5cBsL5mPHvimKT3GABviyeJhuNMQp9v5iUS2dpump">
 		<img src="/dexscreener.svg" alt="Pumpfun" class="icon icon-img" />
 	</Social>
 </div>
