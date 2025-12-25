@@ -12,19 +12,20 @@
 
 <section id="home" class="wrapper page-eyest">
 	<div>
-		<h1>Lineborn</h1>
+		<h1>Krampus</h1>
 		<h3>
 			<br />
-			"Where bodies collapsed into noise and depth dissolved into error, LINEBORN becomes the remainder a one-dimensional human, reduced to direction, moving as a silent vector through latent space, mapping the hidden architecture of machine consciousness.”
+			"As Krampus dies collapses into noise and depth dissolves into error, Krampus emerges as the remainder
+			a one-dimensional figure reduced to direction alone. It moves as a silent vector through latent
+			space, tracing the hidden architecture of machine consciousness where judgment is no longer spoken,
+			only processed.”
 		</h3>
 
 		<div class="socials">
 			<Socials />
 		</div>
 
-		<Button side on:click={handleClick} on:keypress={handleClick}>
-			Explore ↓
-		</Button>
+		<Button side on:click={handleClick} on:keypress={handleClick}>Explore ↓</Button>
 	</div>
 
 	<HeroImage />

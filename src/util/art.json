@@ -1,54 +1,22 @@
 [
     {
-        "name": "Energy",
-        "tall": true
-    },
-    {
-        "name": "DISSOLUTION",
+        "name": "kramus/art1",
         "tall": true,
-        "position": "right"
-        
+        "extension": "png"
     },
     {
-        "name": "human",
-        "tall": true
-    },
-    {
-        "name": "Buddha",
-        "tall": true
-    },
-    {
-        "name": "Oni",
-        "tall": true
-    },
-    {
-        "name": "AFTERDEPTH",
+        "name": "kramus/art2",
         "tall": true,
-        "subtitle": "****"
+        "extension": "png"
     },
     {
-        "name": "REDUCED",
-        "tall": true
+        "name": "kramus/art3",
+        "tall": true,
+        "extension": "png"
     },
     {
-        "name": "Marble",
-        "tall": true
-    },
-    {
-        "name": "ASCENSION",
-        "tall": true
-    },
-    {
-        "name": "VEIL",
-        "tall": true
-    },
-    {
-        "name": "LAMENT",
-        "tall": true
-    },
-    {
-        "name": "EVANESCENCE",
-        "tall": true
+        "name": "kramus/art4",
+        "tall": true,
+        "extension": "png"
     }
-    
 ]

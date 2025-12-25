@@ -1,23 +1,9 @@
 <script lang="ts">
-	import { onMount } from 'svelte';
-
 	let zoom = false;
 	let xRotation = 0;
 	let yRotation = 0;
 
-	let imgW = 0;
-	let imgH = 0;
-
-	const src = 'art/linebornnobg.png';
-
-	onMount(() => {
-		const img = new Image();
-		img.src = src;
-		img.onload = () => {
-			imgW = img.naturalWidth;
-			imgH = img.naturalHeight;
-		};
-	});
+	const src = '/krampus.webp';
 
 	function enterRotate3D(e: MouseEvent) {
 		zoom = true;
@@ -48,8 +34,6 @@
 		role="img"
 		style="
 			background-image: url({src});
-			width: {imgW}px;
-			height: {imgH}px;
 			transform: perspective(500px)
 				{zoom ? 'scale(1.05)' : ''}
 				rotateX({xRotation}deg)
@@ -71,6 +55,17 @@
 		}
 	}
 
+	.img-container {
+		z-index: 1;
+		animation: float 6s ease-in-out infinite;
+		animation-play-state: running;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		width: 100%;
+		height: 100%;
+	}
+
 	.img {
 		border-radius: 48px;
 		width: 425px;
@@ -80,11 +75,12 @@
 		transition:
 			width 0.4s var(--bezier-one),
 			transform 0.4s var(--bezier-one);
-		align-self: start;
 		background-color: var(--elevation-one);
 		background-size: cover;
 		background-position: center;
 		background-repeat: no-repeat;
+		border: 1px solid rgba(255, 255, 255, 0.1);
+		box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
 
 		@media (max-width: 768px) {
 			display: none;
@@ -93,17 +89,6 @@
 		@media (max-width: 1240px) {
 			width: clamp(340px, 40vw, 425px);
 			height: clamp(300px, 40vw, 400px);
-		}
-	}
-
-	.img-container {
-		z-index: 1;
-		animation: float 6s ease-in-out infinite;
-		animation-play-state: running;
-
-		@media (max-width: 1240px) {
-			display: flex;
-			justify-content: center;
 		}
 	}
 </style>

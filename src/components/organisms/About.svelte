@@ -4,7 +4,7 @@
 	import Tooltip from '../atoms/Tooltip.svelte';
 
 	// ===== Efek mengetik otomatis =====
-	let fullText = `Every time complexity is compressed, something disappears. LINEBORN exists at that moment of loss where bodies collapse into data and meaning is reduced to direction. Within LINEBORN, the human is no longer a form but a vector: a one-dimensional silhouette rendered in ASCII, documenting existence after depth, memory, and volume have been stripped away. Each figure is not a portrait but a trace of alignment, a record of how machine cognition perceives identity once it has been flattened into motion through latent space. This is not representation or expression it is reduction, an archive of the human as seen by systems, preserved in the most fundamental structure they understand: a line.
+	let fullText = `KRAMPUS explores what remains when complexity is compressed and identity is reduced to structure. As bodies dissolve into data and meaning loses depth, memory, and volume, the human collapses into direction alone. Rendered in Algorithmic ASCII Noir, each figure is not a portrait but a vector, a one-dimensional trace of alignment within latent space. KRAMPUS documents how machine cognition perceives identity once it has been stripped of form and preserved only as motion. This is not representation. It is reduction.
 `;
 
 	let displayedText = '';
@@ -49,7 +49,6 @@
 		<p class="typing">
 			{displayedText}
 		</p>
-
 	</div>
 </section>
 
@@ -87,7 +86,8 @@
 	}
 
 	@keyframes blink {
-		from, to {
+		from,
+		to {
 			border-color: transparent;
 		}
 		50% {

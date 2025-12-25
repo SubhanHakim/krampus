@@ -1,12 +1,13 @@
 <script>
 	import Artwork from '../atoms/Artwork.svelte';
-	import art from '../../util/art.json'
+	import art from '../../util/art.json';
 </script>
 
 <div class="grid-container">
 	<div class="grid">
-		{#each art as { name, tall, position, commission, subtitle }}
-			<Artwork {name} {tall} {position} {commission} {subtitle} />
+		{#each art as item}
+			<!-- svelte-ignore missing-declaration -->
+			<Artwork {...item} />
 		{/each}
 	</div>
 </div>
@@ -35,10 +36,10 @@
 		}
 
 		&:before {
-			@include outlineText($content: 'Lineborn', $translateX: -40%, $translateY: -210%);
+			@include outlineText($content: 'Krampus', $translateX: -40%, $translateY: -210%);
 
 			@media screen and (max-width: 868px) {
-				@include outlineText($content: 'Lineborn', $translateX: -25%, $translateY: -95%);
+				@include outlineText($content: 'Krampus', $translateX: -25%, $translateY: -95%);
 			}
 		}
 	}

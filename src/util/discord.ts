@@ -5,4 +5,4 @@ class DiscordUser {
     ) {}
   }
   
-  export let user = new DiscordUser("lineborn", "");
+  export let user = new DiscordUser("Krampus", "");

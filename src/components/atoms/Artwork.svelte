@@ -1,12 +1,13 @@
 <script lang="ts">
 	import { fly } from 'svelte/transition';
 	import { cubicOut, quintOut } from 'svelte/easing';
-	
+
 	export let name = '';
 	export let tall = false;
-	export let position = "center";
+	export let position = 'center';
 	export let commission = false;
 	export let subtitle = 'Click anywhere to dismiss';
+	export let extension = 'webp';
 
 	let clicked = false;
 
@@ -26,7 +27,7 @@
 <button
 	class="card"
 	class:tall
-	style="background-position: {position}; background-image:url(art/{name}.webp);"
+	style="background-position: {position}; background-image:url(art/{name}.{extension});"
 	aria-label={name}
 	on:click={() => (clicked = true)}
 	on:keypress={() => (clicked = true)}
@@ -36,9 +37,9 @@
 
 <svelte:head>
 	{#if clicked}
-		<title>lineborn {name}</title>
+		<title>Krampus {name}</title>
 	{:else}
-		<title>lineborn</title>
+		<title>Krampus</title>
 	{/if}
 </svelte:head>
 
@@ -54,7 +55,7 @@
 		out:fly={{ y: 50, easing: cubicOut, duration: 300 }}
 	>
 		<h3>{name}</h3>
-		<img src="art/{name}.webp" alt={name} />
+		<img src="art/{name}.{extension}" alt={name} />
 		<h6>{subtitle}</h6>
 	</div>
 {/if}
